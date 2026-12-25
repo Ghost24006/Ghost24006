@@ -50,6 +50,6 @@
 # 🐍 Contribution Activity:
 
 <p align="center">
-  <img src="XX_HTTPS_https://githubusercontent.com" alt="Contribution Snake" />
+  <img src="https://github.com/Ghost24006/Ghost24006/raw/refs/heads/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
