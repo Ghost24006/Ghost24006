@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 - 🔭 Currently building projects and strengthening my core foundations in **C, Python, and Java**.
 - 🌱 Exploring **Data Structures, Algorithms, and modern web development**.
 - 💻 Focused on writing clean, logical, and efficient code.
@@ -6,7 +6,7 @@
 
 ---
 
-# 💻 Tech Stack:
+# 💻 Tech Stack
 
 **Languages**
 
@@ -38,12 +38,21 @@
   <a href="https://https://git-scm.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" /></a>
 </p>
 
----
+**Coding Platforms**
 
-# 📊 GitHub Stats:
+<p align="left">
+  <a href="https://leetcode.com/u/Ghost24_06/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg" width="48" height="48" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/user/abishakea21j/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" width="48" height="48" alt="GeeksforGeeks" /></a>
+</p>
+
+
+
+# 📊 GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Ghost24006&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+---
 
 ---
 
