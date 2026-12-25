@@ -1,15 +1,57 @@
 # 💫 About Me:
-- 🔭 Currently building projects and strengthening my core foundations in **C, Python, and Java**.<br>- 🌱 Exploring **Data Structures, Algorithms, and modern web development**.<br>- 💻 Focused on writing clean, logical, and efficient code.<br>- 🤝 Open to collaborating on beginner-friendly open-source projects and coding challenges.
-
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Ghost24006&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+- 🔭 Currently building projects and strengthening my core foundations in **C, Python, and Java**.
+- 🌱 Exploring **Data Structures, Algorithms, and modern web development**.
+- 💻 Focused on writing clean, logical, and efficient code.
+- 🤝 Open to collaborating on beginner-friendly open-source projects and coding challenges.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ghost24006&icon=0&color=blue)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 💻 Tech Stack:
+
+**Languages**
+
+<p align="left">
+  <a href="https://devdocs.io/c/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" height="42" alt="C" /></a>
+  <a href="https://dev.java/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42" height="42" alt="Java" /></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" /></a>
+</p>
+
+**Frameworks & Data Science**
+
+<p align="left">
+  <a href="https://anaconda.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" width="42" height="42" alt="Anaconda" /></a>
+  <a href="https://tiangolo.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="42" height="42" alt="FastAPI" /></a>
+</p>
+
+**Databases**
+
+<p align="left">
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" /></a>
+  <a href="https://www.sqlite.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" /></a>
+</p>
+
+**Tools & Design**
+
+<p align="left">
+  <a href="https://figma.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Figma" /></a>
+  <a href="https://visualstudio.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" /></a>
+  <a href="https://https://git-scm.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" /></a>
+</p>
+
+---
+
+# 📊 GitHub Stats:
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <br/>
+  <img src="https://demolab.com" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+</p>
+
+---
+
+<a href="https://visitcount.itsvg.in" target="_blank">
+  <img src="https://https://komarev.com" alt="Profile Views" />
+</a>
