@@ -44,3 +44,12 @@
 ![](https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Ghost24006&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+
+---
+
+# 🐍 Contribution Activity:
+
+<p align="center">
+  <img src="XX_HTTPS_https://githubusercontent.com" alt="Contribution Snake" />
+</p>
+
