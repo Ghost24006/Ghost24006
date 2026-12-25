@@ -41,17 +41,6 @@
 ---
 
 # 📊 GitHub Stats:
-
-<p align="left">
-  <img src="https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://demolab.com" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-</p>
-
----
-
-<a href="https://visitcount.itsvg.in" target="_blank">
-  <img src="https://https://komarev.com" alt="Profile Views" />
-</a>
+![](https://github-readme-stats.shion.dev/api?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Ghost24006&theme=tokyonight&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ghost24006&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
