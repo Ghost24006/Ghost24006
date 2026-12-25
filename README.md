@@ -45,6 +45,9 @@
   <a href="https://www.geeksforgeeks.org/user/abishakea21j/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/GeeksforGeeks.svg" width="48" height="48" alt="GeeksforGeeks" /></a>
 </p>
 
+## 📊 LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ghost24_06?theme=dark&font=Karma&ext=contest)
 
 
 # 📊 GitHub Stats
